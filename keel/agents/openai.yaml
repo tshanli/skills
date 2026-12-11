@@ -1,0 +1,8 @@
+interface:
+  display_name: Keel
+  short_description: Resolve tradeoffs in scope, evidence and effort
+  default_prompt: Use $keel to review this decision or plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

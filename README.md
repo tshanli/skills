@@ -11,12 +11,14 @@ npx skills add tshanli/skills
 Install a specific skill:
 
 ```bash
-npx skills add tshanli/skills --skill <name>
+npx skills add tshanli/skills --skill keel
 ```
 
 ## Skills
 
-None at the moment. `orch-round`, `review-and-capture`, and `capture-review` were removed: orchestration and review are being rewritten as a standalone program.
+| Skill | Description |
+| --- | --- |
+| [`keel`](keel/SKILL.md) | Decision principles for choosing between technical options, plans, new dependencies, and whether a project is worth doing. |
 
 ## License
 
